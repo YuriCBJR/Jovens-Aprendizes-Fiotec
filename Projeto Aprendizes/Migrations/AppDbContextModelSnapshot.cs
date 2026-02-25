@@ -33,6 +33,14 @@ namespace Projeto_Aprendizes.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Efetivados");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Nome = "Davi",
+                            Setor = "TI"
+                        });
                 });
 
             modelBuilder.Entity("Projeto_Aprendizes.Models.JovensAprendizes", b =>
@@ -55,6 +63,15 @@ namespace Projeto_Aprendizes.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("JovensAprendizes");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Disponibilidade = true,
+                            Nome = "Yuri",
+                            Setor = "TI"
+                        });
                 });
 #pragma warning restore 612, 618
         }
